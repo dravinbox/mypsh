@@ -1,0 +1,28 @@
+{
+  "packages": [
+    {
+      "name": "Git",
+      "id": "Git.Git",
+      "source": "winget",
+      "reason": "Git prompt status"
+    },
+    {
+      "name": "zoxide",
+      "id": "ajeetdsouza.zoxide",
+      "source": "winget",
+      "reason": "j directory jumper"
+    },
+    {
+      "name": "Node.js LTS",
+      "id": "OpenJS.NodeJS.LTS",
+      "source": "winget",
+      "reason": "npx-based codex commands"
+    },
+    {
+      "name": "Windows Terminal",
+      "id": "Microsoft.WindowsTerminal",
+      "source": "winget",
+      "reason": "lo split-pane helper"
+    }
+  ]
+}

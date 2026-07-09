@@ -1,0 +1,9 @@
+{
+  "packages": [
+    {
+      "name": "@openai/codex",
+      "version": "0.142.3",
+      "reason": "codex and codexf PowerShell shortcuts"
+    }
+  ]
+}
